@@ -172,7 +172,7 @@ void uploadDataFile(char names[][NAMESIZE],int bins[],double prices [],int*size)
   printf("Uploading data file ...\n");
   *size=0;
   FILE *f;
-  f=fopen("D:\\books.txt","r");
+  f=fopen("books.txt","r");
   for(int i =0;i<MAXSIZE;i++)
   {
 
@@ -189,7 +189,7 @@ void updateDataFile(char names[][NAMESIZE],int bins[],double prices [],int size)
 {
     printf("\nUpdating data file ...\n");
     FILE* f;
-    f=fopen("D:\\books.txt","w");
+    f=fopen("books.txt","w");
     for(int i=0;i<size;i++)
     {
         fprintf(f,"%s\t%d\t%0.2lf\n",names [i],bins[i],prices[i]);

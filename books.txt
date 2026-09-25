@@ -1,0 +1,5 @@
+Clean_Code 1001 34.99
+The_Pragmatic_Programmer 1002 42.50
+Introduction_to_Algorithms 1003 89.00
+Operating_System_Concepts 1004 75.25
+Computer_Networking 1005 68.40
